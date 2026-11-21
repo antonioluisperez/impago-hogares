@@ -1,0 +1,28 @@
+variable,tramo,hogares,riesgo_predicho,impago_real
+fin_de_mes,1.0,943.0,0.1789,0.1856
+fin_de_mes,2.0,1765.0,0.1098,0.1054
+fin_de_mes,3.0,4253.0,0.0646,0.071
+fin_de_mes,4.0,5876.0,0.0289,0.0288
+fin_de_mes,5.0,4480.0,0.016,0.0161
+fin_de_mes,6.0,901.0,0.01,0.0111
+carga_vivienda,<10 %,8425.0,0.0263,0.0268
+carga_vivienda,10-20 %,5759.0,0.0495,0.0545
+carga_vivienda,20-30 %,2041.0,0.0778,0.0789
+carga_vivienda,30-40 %,854.0,0.1039,0.1042
+carga_vivienda,>40 %,1039.0,0.1174,0.1097
+renta_uc,20 % más pobre,3652.0,0.0841,0.0876
+renta_uc,2.º quintil,3651.0,0.0609,0.0663
+renta_uc,3.º quintil,3651.0,0.0458,0.0433
+renta_uc,4.º quintil,3651.0,0.0338,0.0331
+renta_uc,20 % más rico,3651.0,0.0188,0.02
+parados,dos o más,257.0,0.1342,0.144
+parados,nadie,15620.0,0.0424,0.0429
+parados,una persona,2274.0,0.0829,0.0871
+tenencia,alquiler de mercado,1931.0,0.1075,0.1124
+tenencia,alquiler reducido,449.0,0.1152,0.0958
+tenencia,cesión gratuita,1088.0,0.0582,0.0689
+tenencia,propiedad con hipoteca,4847.0,0.0662,0.0654
+tenencia,propiedad sin hipoteca,9941.0,0.0247,0.0264
+retraso_año_anterior,no,10598.0,0.0346,0.0338
+retraso_año_anterior,sin dato,6939.0,0.0508,0.054
+retraso_año_anterior,sí,719.0,0.2357,0.2517

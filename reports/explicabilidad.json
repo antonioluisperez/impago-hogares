@@ -1,0 +1,50 @@
+{
+  "odds_ratio_por_paso": {
+    "fin_de_mes": 0.732168290972393,
+    "no_puede_imprevistos": 1.6509336241995516,
+    "retraso_año_anterior": 3.9851083893427446,
+    "parados": 1.1391163337102421,
+    "privaciones": 1.0471208338885347,
+    "tiene_prestamos": 0.8809983417830136
+  },
+  "top10_logistica": [
+    "Cómo llega a fin de mes",
+    "Régimen de la vivienda",
+    "No puede afrontar imprevistos",
+    "Cambio de renta frente al año anterior",
+    "Renta del hogar",
+    "Carga de los préstamos",
+    "Intensidad de trabajo",
+    "Más parados que el año anterior",
+    "Miembros del hogar",
+    "Perdió un empleo"
+  ],
+  "top10_lightgbm": [
+    "Cómo llega a fin de mes",
+    "No puede afrontar imprevistos",
+    "Régimen de la vivienda",
+    "Comunidad autónoma",
+    "Carga de los préstamos",
+    "Retraso en algún pago el año anterior",
+    "Peso del coste de la vivienda",
+    "Renta por unidad de consumo",
+    "Peso de las ayudas en la renta",
+    "Edad de la persona de referencia"
+  ],
+  "caso": {
+    "riesgo": 0.5907910779282746,
+    "cayo_en_impago": 0,
+    "tenencia": "propiedad con hipoteca",
+    "fin_de_mes": 2.0,
+    "miembros": 3,
+    "parados": 0.0,
+    "contribuciones": {
+      "Retraso en algún pago el año anterior": 1.358,
+      "Cómo llega a fin de mes": 0.547,
+      "No puede afrontar imprevistos": 0.364,
+      "Carga de los préstamos": 0.315,
+      "Comunidad autónoma": 0.313,
+      "Coste de la vivienda al mes": 0.223
+    }
+  }
+}

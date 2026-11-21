@@ -1,0 +1,8 @@
+escenario,pct_optimo,beneficio_modelo,beneficio_regla_fin_de_mes
+base,0.18,347162.58,164680.11
+contacto a 10 €,0.32,691612.62,600554.34
+contacto a 50 €,0.04,122414.55,9443.47
+eficacia del 15 %,0.04,61207.27,4721.74
+eficacia del 50 %,0.29,901862.4,684257.23
+pérdida de 500 €,0.06,83347.94,12916.3
+pérdida de 2.000 €,0.32,1448028.05,1229009.64

@@ -1,0 +1,46 @@
+{
+  "hogares_prueba": 18256,
+  "impagos_prueba": 914,
+  "tasa_nuevo_impago": 0.05006573181419807,
+  "captura_top10": {
+    "modelo": 0.4223194748358862,
+    "fin de mes": 0.2855579868708972,
+    "umbral de pobreza": 0.19912472647702406,
+    "azar": 0.1
+  },
+  "captura_top20": {
+    "modelo": 0.611597374179431,
+    "fin de mes": 0.45842450765864334,
+    "umbral de pobreza": 0.350109409190372,
+    "azar": 0.2
+  },
+  "precision_top10_modelo": 0.2114373356704645,
+  "equilibrio_perdida_x_eficacia_eur": {
+    "top10": {
+      "modelo": 118.23834196891193,
+      "fin de mes": 174.86590038314174,
+      "umbral de pobreza": 250.76923076923077,
+      "azar": 499.34354485776805
+    },
+    "top20": {
+      "modelo": 163.29159212880143,
+      "fin de mes": 217.85202863961814,
+      "umbral de pobreza": 285.25,
+      "azar": 499.34354485776805
+    }
+  },
+  "supuestos": {
+    "cartera": 100000,
+    "coste_contacto": 25.0,
+    "eficacia": 0.3,
+    "perdida_por_impago": 900.0
+  },
+  "beneficio_top10": {
+    "modelo": 320880.80631025427,
+    "fin de mes": 136010.07887817698,
+    "azar": -114822.52410166521
+  },
+  "pct_contacto_optimo": 0.18,
+  "beneficio_optimo": 347162.5766871165,
+  "beneficio_optimo_regla_fin_de_mes": 164680.10517090262
+}

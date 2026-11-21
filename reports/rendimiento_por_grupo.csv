@@ -1,0 +1,23 @@
+tipo,grupo,hogares,impagos,tasa_real,riesgo_predicho,ROC_AUC
+tenencia,alquiler de mercado,1931,217,0.1124,0.1075,0.7619
+tenencia,alquiler reducido,449,43,0.0958,0.1152,0.7392
+tenencia,cesión gratuita,1088,75,0.0689,0.0582,0.7581
+tenencia,propiedad con hipoteca,4847,317,0.0654,0.0662,0.7612
+tenencia,propiedad sin hipoteca,9941,262,0.0264,0.0247,0.734
+comunidad,Andalucía,1909,130,0.0681,0.0587,0.7733
+comunidad,Aragón,779,34,0.0436,0.0301,0.7966
+comunidad,Asturias,691,27,0.0391,0.0385,0.8401
+comunidad,Baleares,524,31,0.0592,0.0534,0.8437
+comunidad,C. Valenciana,1408,51,0.0362,0.0522,0.8078
+comunidad,Canarias,605,45,0.0744,0.0801,0.8397
+comunidad,Cantabria,556,20,0.036,0.0323,0.7793
+comunidad,Castilla y León,1099,49,0.0446,0.039,0.7946
+comunidad,Castilla-La Mancha,743,44,0.0592,0.0575,0.7432
+comunidad,Cataluña,3513,185,0.0527,0.0493,0.7903
+comunidad,Extremadura,673,37,0.055,0.0435,0.7749
+comunidad,Galicia,1078,41,0.038,0.0409,0.7037
+comunidad,La Rioja,464,20,0.0431,0.0351,0.8399
+comunidad,Madrid,1836,85,0.0463,0.046,0.7603
+comunidad,Murcia,735,50,0.068,0.0716,0.801
+comunidad,Navarra,531,19,0.0358,0.0429,0.7415
+comunidad,País Vasco,897,31,0.0346,0.0371,0.8368

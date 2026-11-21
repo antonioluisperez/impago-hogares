@@ -1,0 +1,53 @@
+,logistica,lightgbm,nombre
+fin_de_mes,0.3069,0.3999,Cómo llega a fin de mes
+tenencia,0.2507,0.1898,Régimen de la vivienda
+no_puede_imprevistos,0.1978,0.2138,No puede afrontar imprevistos
+cambio_renta,0.1718,0.0677,Cambio de renta frente al año anterior
+renta,0.1687,0.0565,Renta del hogar
+carga_prestamos,0.1652,0.1156,Carga de los préstamos
+intensidad_trabajo,0.1464,0.0498,Intensidad de trabajo
+mas_parados,0.1457,0.008,Más parados que el año anterior
+miembros,0.1403,0.0138,Miembros del hogar
+perdio_empleo,0.1388,0.0066,Perdió un empleo
+coste_vivienda_mes,0.1078,0.0595,Coste de la vivienda al mes
+ref_edad,0.1066,0.0694,Edad de la persona de referencia
+retraso_año_anterior,0.0859,0.1148,Retraso en algún pago el año anterior
+region,0.0833,0.1286,Comunidad autónoma
+alquiler_mes,0.0751,0.0194,Alquiler al mes
+empeora_fin_de_mes,0.053,0.0363,Le cuesta más llegar a fin de mes
+privaciones,0.0526,0.0463,Privaciones materiales
+ref_actividad,0.0473,0.035,Actividad de la persona de referencia
+peso_transferencias,0.0467,0.0739,Peso de las ayudas en la renta
+ref_estudios_superiores,0.0439,0.0211,Persona de referencia con estudios superiores
+ref_salud,0.0426,0.0358,Salud de la persona de referencia
+tiene_prestamos,0.0425,0.0167,Tiene préstamos
+urbanizacion,0.0399,0.0125,Grado de urbanización
+mayores_65,0.0378,0.0064,Mayores de 65
+tipo_vivienda,0.0352,0.0309,Tipo de vivienda
+parados,0.0329,0.0067,Personas en paro
+menores_18,0.0325,0.0089,Menores de 18
+no_puede_calefaccion,0.0323,0.0102,No puede mantener la casa caliente
+ref_estudios_basicos,0.0261,0.0089,Persona de referencia con estudios básicos
+con_mala_salud,0.0238,0.0033,Miembros con mala salud
+incapacitados,0.0215,0.004,Incapacitados para trabajar
+no_puede_vacaciones,0.0172,0.0117,No puede irse de vacaciones
+carga_vivienda,0.0159,0.0953,Peso del coste de la vivienda
+no_puede_muebles,0.0152,0.0187,No puede cambiar muebles
+no_puede_coche,0.015,0.012,No puede tener coche
+jubilados,0.0125,0.0086,Jubilados
+recibe_ayuda_familia,0.0107,0.0035,Cobra ayuda familiar
+ocupados,0.0106,0.0088,Personas que trabajan
+no_puede_ordenador,0.0098,0.0071,No puede tener ordenador
+habitaciones_por_persona,0.0096,0.0556,Habitaciones por persona
+recibe_ayuda_exclusion,0.0075,0.0046,Cobra ayuda contra la exclusión
+intereses_hipoteca,0.005,0.0544,Intereses de hipoteca
+peso_paro,0.0048,0.0119,Peso del paro en la renta
+renta_uc,0.0046,0.0891,Renta por unidad de consumo
+rentas_trabajo,0.0045,0.0541,Rentas del trabajo
+menores_14,0.0041,0.0075,Menores de 14
+ref_temporal,0.0031,0.0006,Persona de referencia con contrato temporal
+no_puede_carne,0.003,0.0008,No puede comer carne o pescado
+temporales,0.0028,0.0016,Contratos temporales
+recibe_ayuda_vivienda,0.0027,0.0004,Cobra ayuda a la vivienda
+prestacion_paro,0.0015,0.0127,Prestación por desempleo
+ref_mujer,0.0,0.0366,Persona de referencia mujer
